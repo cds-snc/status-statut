@@ -1,7 +1,7 @@
 url: https://superset.cds-snc.ca/healthcheck
 status: up
 code: 200
-responseTime: 325
-lastUpdated: 2026-12-08T23:03:09.765Z
+responseTime: 193
+lastUpdated: 2026-12-09T23:03:26.327Z
 startTime: 2025-03-03T17:54:34.721Z
 generator: Upptime <https://github.com/upptime/upptime>
