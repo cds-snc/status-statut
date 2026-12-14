@@ -194,6 +194,14 @@ sites:
       - ethanWallace
       - melaniebmn
       - adorayi
+  - name: CanadaLogin Partner Portal
+    url: https://app.partner-partenaire.login-connexion.canada.ca
+    assignees:
+      - cds-yiwei
+      - justin-hollick
+      - kevanadlard
+      - andreanneab
+      - colindouglas
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
